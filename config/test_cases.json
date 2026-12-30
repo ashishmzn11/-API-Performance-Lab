@@ -1,0 +1,27 @@
+
+{
+  "test_cases": [
+    {
+      "name": "Get Single Post",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "expected_status": 200,
+      "expected_keys": ["id", "title", "body"]
+    },
+    {
+      "name": "Create New Post",
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "payload": {
+        "title": "Automation Testing",
+        "body": "Testing API with Python",
+        "userId": 1
+      },
+      "expected_status": 201,
+      "expected_keys": ["id", "title", "body"]
+    }
+  ]
+}
